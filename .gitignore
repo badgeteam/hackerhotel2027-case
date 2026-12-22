@@ -1,0 +1,4 @@
+*.zip
+/export
+*.lock
+*.bak
